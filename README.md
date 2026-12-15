@@ -1,39 +1,56 @@
-# Silly cat posters (SPT 4.1, needs WTT-ServerCommonLib)
+# Silly cat posters
 
-Adds 16 cat posters. Each one:
-- can be hung on the hideout poster walls
-- sells on the flea for 250k–8M ₽ (Black Hole Cat is the top, the Floppas are next)
+A poster pack for SPT that adds 16 silly cats to Tarkov. Hang them on your hideout walls, find them in raids, or trade them on the flea market.
 
-Most posters spawn in raids like the vanilla flyers. Three have their own spawns instead, set in `SPECIAL_SPAWNS` in `Tools/build_posters.py`:
-- **Black Hole Cat:**
-  - Labs red keycard room shelf: about 10% per raid.
-  - Customs Dorm 314: about 0.5% per raid.
-  - Nowhere else.
-- **Floppa** and **Floppa in a Tub**, each:
-  - Customs Dorm 314: about 2.5% per raid.
-  - Any vanilla poster wall spot, on any map: about 0.3% per raid.
+## Features
+- 16 cat posters, from Snow Leopard Mei Mei to the legendary Black Hole Cat.
+- Every poster can be hung on the hideout poster walls.
+- Most posters spawn in raids on the same wall spots as the vanilla posters.
+- They can be bought and sold on the flea market for 250k to 8M roubles.
+- The rarest cats have their own spawns:
+  - **Black Hole Cat** spawns only in the Labs red keycard room, with a very small chance in Customs Dorm 314.
+  - **Floppa** and **Floppa in a Tub** are very rare. They show up most often in Customs Dorm 314.
 
-These chances are worked out from SPT's loose-loot data for each map (spots drawn per raid and the map's total weight). Mods that change how much loot spawns will move them.
+## The posters
+| Poster | Flea price |
+|---|---|
+| Black Hole Cat | ~8,000,000 |
+| Floppa | ~4,000,000 |
+| Floppa in a Tub | ~3,500,000 |
+| Smirking Cat | ~1,500,000 |
+| Glorp | ~1,200,000 |
+| Uni | ~1,000,000 |
+| Zagurt | ~900,000 |
+| Luna Siren | ~800,000 |
+| Grape Head Cat | ~700,000 |
+| Mei Mei Hash Brown | ~600,000 |
+| Torsion | ~500,000 |
+| Wawa | ~450,000 |
+| Zazu | ~400,000 |
+| Silly Zazu | ~350,000 |
+| Mei Mei | ~300,000 |
+| Snow Leopard Mei Mei | ~250,000 |
 
-Snow Leopard Mei Mei keeps its ID from the first release (`654f572bd764bf6b0c5a87e0`), so existing copies keep working.
+## Requirements
+- SPT 4.1
+- [WTT-CommonLib](https://forge.sp-tarkov.com/) 3.0 or newer (server and client parts)
 
-## Layout
-- `Mod/` is the finished mod folder. A copy of it is deployed to `SPT_Runtime/user/mods/SillyCatPosters`.
-- `Art/source/` holds the original pictures. `Art/prepared/` holds the generated 3:4 poster images.
-- `Tools/build_posters.py` holds the poster table: IDs, names, prices and descriptions. It builds everything in `Mod/` except the DLL.
-- `Tools/prepare_images.py` makes each picture 3:4:
-  - Pictures that are already close are cropped.
-  - Others are fitted whole, padded with a blurred copy of themselves or with their plain border colour.
-- `Tools/BundleCloner/` clones the vanilla `prestige_01` flyer with a new texture.
-- `Server/` is the C# source for `SillyCatPosters.dll` (net10.0).
+## Installation
+1. Install WTT-CommonLib if you don't already have it.
+2. Download `SillyCatPosters-v2.0.0.zip` from the [Releases](../../releases) page.
+3. Close the game and the SPT server.
+4. Unzip it so the `SillyCatPosters` folder sits inside your SPT server's `user/mods` folder:
+   ```
+   SPT/user/mods/SillyCatPosters/
+   ├── SillyCatPosters.dll
+   ├── bundles.json
+   ├── bundles/
+   └── db/
+   ```
+5. Start the SPT server. You should see `Silly cat posters` in the list of loaded mods.
+6. Start the game.
 
-## Add a poster or change a price
-1. Put the picture in `Art/source/`.
-2. Add or edit a row in `POSTERS` in `Tools/build_posters.py`. A new row needs a new 24-hex ID; never reuse or change an existing one.
-3. Run the build and copy the result:
-```powershell
-cd C:\Games\SPT\ModSource\SillyCatPosters
-python -I Tools\build_posters.py
-Copy-Item -Recurse -Force Mod\* C:\Games\SPT\SPT_Runtime\user\mods\SillyCatPosters
-```
-Prices in the table are the target flea prices. On this setup, flea offers land at about 2.55× the handbook value, so the script sets the handbook value to target ÷ 2.55.
+You need PMC level 15 to see other players' listings on the flea market, the same as vanilla.
+
+## Uninstalling
+Close the game and server, then delete the `user/mods/SillyCatPosters` folder. First sell or remove any cat posters you own, including ones hung in your hideout.
