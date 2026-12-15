@@ -54,3 +54,6 @@ You need PMC level 15 to see other players' listings on the flea market, the sam
 
 ## Uninstalling
 Close the game and server, then delete the `user/mods/SillyCatPosters` folder. First sell or remove any cat posters you own, including ones hung in your hideout.
+
+## License
+MIT, see [LICENSE](LICENSE)
