@@ -1,0 +1,252 @@
+{
+  "laboratory": [
+    {
+      "locationId": "sillycat_blackhole_laboratory_room_0",
+      "probability": 0.01390958,
+      "template": {
+        "Id": "sillycat_blackhole_laboratory_room_0",
+        "IsContainer": false,
+        "useGravity": true,
+        "randomRotation": false,
+        "Position": {
+          "x": -250.68,
+          "y": 4.4,
+          "z": -328.06
+        },
+        "Rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "IsAlwaysSpawn": false,
+        "Root": "a3635dbd4b6d3f679d5ace65",
+        "Items": [
+          {
+            "_id": "a3635dbd4b6d3f679d5ace65",
+            "_tpl": "6b20bffd582d82513cf90b49",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      },
+      "itemDistribution": [
+        {
+          "composedKey": {
+            "key": "a3635dbd4b6d3f679d5ace65"
+          },
+          "relativeProbability": 1
+        }
+      ]
+    },
+    {
+      "locationId": "sillycat_blackhole_laboratory_room_1",
+      "probability": 0.01390958,
+      "template": {
+        "Id": "sillycat_blackhole_laboratory_room_1",
+        "IsContainer": false,
+        "useGravity": true,
+        "randomRotation": false,
+        "Position": {
+          "x": -251.49,
+          "y": 4.4,
+          "z": -327.84
+        },
+        "Rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "IsAlwaysSpawn": false,
+        "Root": "d45d30b1d3ffa6302bac0d22",
+        "Items": [
+          {
+            "_id": "d45d30b1d3ffa6302bac0d22",
+            "_tpl": "6b20bffd582d82513cf90b49",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      },
+      "itemDistribution": [
+        {
+          "composedKey": {
+            "key": "d45d30b1d3ffa6302bac0d22"
+          },
+          "relativeProbability": 1
+        }
+      ]
+    },
+    {
+      "locationId": "sillycat_blackhole_laboratory_room_2",
+      "probability": 0.01390958,
+      "template": {
+        "Id": "sillycat_blackhole_laboratory_room_2",
+        "IsContainer": false,
+        "useGravity": true,
+        "randomRotation": false,
+        "Position": {
+          "x": -251.34,
+          "y": 6.34,
+          "z": -328.4
+        },
+        "Rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "IsAlwaysSpawn": false,
+        "Root": "220ff9d41fafd937412298b5",
+        "Items": [
+          {
+            "_id": "220ff9d41fafd937412298b5",
+            "_tpl": "6b20bffd582d82513cf90b49",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      },
+      "itemDistribution": [
+        {
+          "composedKey": {
+            "key": "220ff9d41fafd937412298b5"
+          },
+          "relativeProbability": 1
+        }
+      ]
+    }
+  ],
+  "bigmap": [
+    {
+      "locationId": "sillycat_blackhole_bigmap_room_0",
+      "probability": 0.00064039,
+      "template": {
+        "Id": "sillycat_blackhole_bigmap_room_0",
+        "IsContainer": false,
+        "useGravity": true,
+        "randomRotation": false,
+        "Position": {
+          "x": 182.77,
+          "y": 6.67,
+          "z": 182.58
+        },
+        "Rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "IsAlwaysSpawn": false,
+        "Root": "1aebbf586670b0e7637cfe06",
+        "Items": [
+          {
+            "_id": "1aebbf586670b0e7637cfe06",
+            "_tpl": "6b20bffd582d82513cf90b49",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      },
+      "itemDistribution": [
+        {
+          "composedKey": {
+            "key": "1aebbf586670b0e7637cfe06"
+          },
+          "relativeProbability": 1
+        }
+      ]
+    },
+    {
+      "locationId": "sillycat_blackhole_bigmap_room_1",
+      "probability": 0.00064039,
+      "template": {
+        "Id": "sillycat_blackhole_bigmap_room_1",
+        "IsContainer": false,
+        "useGravity": true,
+        "randomRotation": false,
+        "Position": {
+          "x": 184.85,
+          "y": 6.67,
+          "z": 182.19
+        },
+        "Rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "IsAlwaysSpawn": false,
+        "Root": "69a6dbb0b7e85cfbb06a044b",
+        "Items": [
+          {
+            "_id": "69a6dbb0b7e85cfbb06a044b",
+            "_tpl": "6b20bffd582d82513cf90b49",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      },
+      "itemDistribution": [
+        {
+          "composedKey": {
+            "key": "69a6dbb0b7e85cfbb06a044b"
+          },
+          "relativeProbability": 1
+        }
+      ]
+    },
+    {
+      "locationId": "sillycat_blackhole_bigmap_room_2",
+      "probability": 0.00064039,
+      "template": {
+        "Id": "sillycat_blackhole_bigmap_room_2",
+        "IsContainer": false,
+        "useGravity": true,
+        "randomRotation": false,
+        "Position": {
+          "x": 183.18,
+          "y": 6.67,
+          "z": 183.85
+        },
+        "Rotation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "IsAlwaysSpawn": false,
+        "Root": "6046fe91cf3a8b320ef266d1",
+        "Items": [
+          {
+            "_id": "6046fe91cf3a8b320ef266d1",
+            "_tpl": "6b20bffd582d82513cf90b49",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      },
+      "itemDistribution": [
+        {
+          "composedKey": {
+            "key": "6046fe91cf3a8b320ef266d1"
+          },
+          "relativeProbability": 1
+        }
+      ]
+    }
+  ]
+}
