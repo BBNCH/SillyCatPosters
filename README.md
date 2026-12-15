@@ -39,9 +39,9 @@ A poster pack for SPT that adds 16 silly cats to Tarkov. Hang them on your hideo
 1. Install WTT-CommonLib if you don't already have it.
 2. Download `SillyCatPosters-v2.0.0.zip` from the [Releases](../../releases) page.
 3. Close the game and the SPT server.
-4. Unzip it so the `SillyCatPosters` folder sits inside your SPT server's `user/mods` folder:
+4. Unzip it into your main SPT folder, the one that contains `SPT_Runtime`. The mod ends up here:
    ```
-   SPT/user/mods/SillyCatPosters/
+   SPT/SPT_Runtime/user/mods/SillyCatPosters/
    ├── SillyCatPosters.dll
    ├── bundles.json
    ├── bundles/
@@ -53,7 +53,7 @@ A poster pack for SPT that adds 16 silly cats to Tarkov. Hang them on your hideo
 You need PMC level 15 to see other players' listings on the flea market, the same as vanilla.
 
 ## Uninstalling
-Close the game and server, then delete the `user/mods/SillyCatPosters` folder. First sell or remove any cat posters you own, including ones hung in your hideout.
+Close the game and server, then delete the `SPT_Runtime/user/mods/SillyCatPosters` folder. First sell or remove any cat posters you own, including ones hung in your hideout.
 
 ## License
 MIT, see [LICENSE](LICENSE)
